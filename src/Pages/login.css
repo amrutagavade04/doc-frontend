@@ -1,0 +1,64 @@
+/* Full page background with overlay */
+.login-bg {
+  background-image: url('https://images.pexels.com/photos/4173256/pexels-photo-4173256.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750'); /* Example healthcare image */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  min-height: 100vh;
+}
+
+.login-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 80, 153, 0.5); /* soft blue overlay for contrast */
+  z-index: 1;
+}
+
+/* Bring card above overlay */
+.login-bg .login-card {
+  position: relative;
+  z-index: 2;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Header style */
+.login-header {
+  background: #005099; /* deeper blue for trust & professionalism */
+  font-weight: 600;
+}
+
+/* Button style */
+.btn-login {
+  background: #007bff;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+
+.btn-login {
+  background-color: #2ca3fa; /* calm sky blue */
+  color: #fff;
+}
+
+.header{
+  color:rgba(0, 80, 153, 0.8);;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Form inputs transparent */
+.login-card .form-control {
+  border-radius: 6px;
+}
+
+/* Center content */
+vh-100 {
+  min-height: 100vh !important;
+}

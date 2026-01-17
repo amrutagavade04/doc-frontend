@@ -1,0 +1,251 @@
+/* Healthcare‑Friendly Gradient Sidebar */
+
+/* App.css */
+
+
+
+.page-container {
+ 
+ background: linear-gradient(135deg, #eef3f8, #d4e3f7);
+  color:rgb(16, 16, 124);
+  min-height: 90vh; /* full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  
+}
+
+.welcome-box {
+  background: rgba(255, 255, 255, 0.2); /* semi-transparent box */
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+}
+  
+.welcome-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.welcome-text {
+  font-size: 1.2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.custom-sidebar-gradient {
+  background: linear-gradient(
+    135deg,
+    #4eb6f7, /* soothing sky blue */
+    #68b599  /* soft healing green */
+  );
+  color: #ffffff; /* clean readable text */
+}
+
+/* Menu buttons */
+.custom-sidebar-gradient .sidebar-btn {
+  background: transparent;
+  color: inherit;
+  transition: 0.2s ease;
+}
+
+/* Hover */
+.custom-sidebar-gradient .sidebar-btn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #000;
+}
+
+/* Active menu item */
+.custom-sidebar-gradient .sidebar-btn.active-btn {
+  background-color: rgba(255, 255, 255, 0.5);
+  color: #000;
+  font-weight: 600;
+}
+
+/* Logout button */
+.logout-btn-gradient {
+  background-color: #ea9fa0; /* gentle accent */
+  color: #fff;
+}
+.logout-btn-gradient:hover {
+  background-color: #d97f87;
+}
+/* Sidebar border */
+.sidebar {
+  border: 2px solid #fff;
+  border-radius: 0.5rem;
+}
+
+/* Main content border container */
+.dashboard-content-border {
+  border: 2px solid #fff;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  padding: 1.5rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional: add spacing between sidebar and main content */
+.d-flex > .sidebar + .dashboard-content-border {
+  margin-left: 1rem;
+}
+
+
+/* Sidebar default */
+
+
+/* Always-visible active state */
+.sidebar-btn.active-btn {
+  background: #fff;
+  color: #182848;
+  font-weight: bold;
+  border-left: 4px solid #182848;
+}
+
+/* Optional: keep hover style for others */
+.sidebar-btn:hover:not(.active-btn) {
+  background: rgba(255, 255, 255, 0.2);
+}
+/* Hover stays the same */
+.custom-sidebar-gradient .sidebar-btn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #000;
+}
+
+/* Active menu item — use hover style always */
+.custom-sidebar-gradient .sidebar-btn.active-btn {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  color: #000 !important;
+  font-weight: 600;
+}
+/* Make icons dark on active */
+.custom-sidebar-gradient .sidebar-btn.active-btn svg {
+  color: #000 !important;
+}
+
+/* Also make icons dark on hover */
+.custom-sidebar-gradient .sidebar-btn:hover svg {
+  color: #000 !important;
+}
+
+/* Default icon color stays white */
+.custom-sidebar-gradient .sidebar-btn svg {
+  color: #fff;
+}
+  /* =========================================
+   Sidebar Buttons — Always Active Style
+   ========================================= */
+
+/* Default sidebar button */
+.custom-sidebar-gradient .sidebar-btn {
+  background: transparent;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+/* Default icon color */
+.custom-sidebar-gradient .sidebar-btn svg {
+  color: #fff;
+  transition: color 0.2s ease;
+}
+
+/* When hovered (optional extra effect) */
+.custom-sidebar-gradient .sidebar-btn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #000;
+}
+.custom-sidebar-gradient .sidebar-btn:hover svg {
+  color: #000 !important;
+}
+
+/* Active menu item — same as hover style */
+.custom-sidebar-gradient .sidebar-btn.active-btn {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  color: #000 !important;
+  font-weight: 600;
+}
+.custom-sidebar-gradient .sidebar-btn.active-btn svg {
+  color: #000 !important;
+}
+
+/* Simple border around all buttons */
+.custom-sidebar-gradient .sidebar-btn {
+  border: 1px solid #fff;   /* white border */
+  border-radius: 0.4rem;
+  background: #fff;
+
+  
+  margin-bottom: 6px;
+}
+
+/* Border + background for active item */
+.custom-sidebar-gradient .sidebar-btn.active-btn {
+  background-color: rgba(255, 255, 255, 0.25);
+  border: 2px solid #fff; /* thicker when active */
+  color: #000;
+}
+
+/* Icon color change */
+.custom-sidebar-gradient .sidebar-btn svg {
+  color: #fff;
+}
+.custom-sidebar-gradient .sidebar-btn.active-btn svg {
+  color: #000;
+}
+
+/* ===========================
+   Sidebar Buttons - Simple Border + Rounded + Shadow
+   =========================== */
+
+/* All sidebar buttons */
+.custom-sidebar-gradient .sidebar-btn {
+  border: 1px solid #fff;       /* white border */
+  border-radius: 0.6rem;        /* rounded corners */
+  background: transparent;
+  color: #fff;
+  margin-bottom: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15); /* soft shadow */
+  transition: all 0.2s ease;
+}
+
+/* Icon default color */
+.custom-sidebar-gradient .sidebar-btn svg {
+  color: #fff;
+  transition: color 0.2s ease;
+}
+
+/* Hover effect for all buttons */
+.custom-sidebar-gradient .sidebar-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #000;
+}
+.custom-sidebar-gradient .sidebar-btn:hover svg {
+  color: #000 !important;
+}
+
+/* Active / Selected button style */
+.custom-sidebar-gradient .sidebar-btn.active-btn {
+  background-color: rgba(255, 255, 255, 0.35); /* highlight */
+  color: #000 !important;
+  border: 2px solid #fff; /* thicker border when active */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25); /* stronger shadow */
+}
+
+.custom-sidebar-gradient .sidebar-btn.active-btn svg {
+  color: #000 !important;
+}
